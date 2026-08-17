@@ -1,0 +1,15 @@
+Q1. Employee name aur unka department name display karo.
+Q2. Employee name, salary aur department location display karo. 
+Q3. Employees jinki salary manager ki salary se greater hai. 
+Q4. Har department mein kitne employees hain? Department table se department name bhi display karo. 
+Q5. IT department ke employees se greater salary wale employees find karo. GROUP BY + HAVING
+Q6. Har department mein kitne employees hain? 
+Q7. Har department ki average salary nikalo.
+Q8. Har department ki maximum salary nikalo. 
+Q9. Sirf woh departments nikalo jahan 4 se zyada employees hain.
+Q10. Sirf woh departments nikalo jinki average salary 70,000 se greater hai.
+Q11. Employees whose salary is greater than Rahul's salary. 
+Q12. Employees whose salary is greater than the company average salary.
+Q13. Employees whose salary is greater than the average salary of their own department.
+Q14. Highest salary wale employee(s) find karo. 
+Q15. Second-highest salary wale employee(s) find karo.
